@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jenisKelamin">Jenis Kelamin</string>
+    <string-array name="daftarJenisKel">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+    <string name="btnInfo">Informasi</string>
+    <string-array name="daftarBahasa">
+        <item>Indonesia</item>
+        <item>Spanyol</item>
+    </string-array>
+    <string name="pilihBahasa">Pilih Bahasa</string>
+</resources>

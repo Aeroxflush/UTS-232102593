@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name" translatable="false">UTS-232102593</string>
+    <string name="jenisKelamin">Gender</string>
+    <string-array name="daftarJenisKel">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+    <string name="btnInfo">Information</string>
+    <string-array name="daftarBahasa">
+        <item>Indonesian</item>
+        <item>Spanish</item>
+    </string-array>
+    <string name="pilihBahasa">Select Language</string>
+</resources>
